@@ -7,7 +7,7 @@ export default defineConfig({
     port: 3001,
     proxy: {
       "/api": {
-        target: "http://localhost:5002",
+        target: "https://technohacks-task-7-blogapp.onrender.com",
         changeOrigin: true
       }
     }

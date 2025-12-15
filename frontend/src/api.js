@@ -1,4 +1,4 @@
-export const API = import.meta.env.VITE_API_URL || "/api"; // with vite proxy this points to backend
+export const API = "https://technohacks-task-7-blogapp.onrender.com/api"; // with vite proxy this points to backend
 
 const opts = {
   headers: { "Content-Type": "application/json" }
